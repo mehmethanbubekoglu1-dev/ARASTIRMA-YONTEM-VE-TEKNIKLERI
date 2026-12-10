@@ -60,18 +60,21 @@ pytest -v test_eduai_analyzer.py
 
 **PyTest Çıktısı:**
 
-```text
-collected 6 items
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content
+plugins: typeguard-4.6.1, langsmith-0.16.6, anyio-4.16.0, platformdirs-4.14.9
+collected 6 items                                                              
 
-test_eduai_analyzer.py::test_ts01_olmayan_dosya_hatasi PASSED                [ 16%]
-test_eduai_analyzer.py::test_ts02_sira_kodlama PASSED                        [ 33%]
-test_eduai_analyzer.py::test_ts03_grup_birlestirme PASSED                    [ 50%]
-test_eduai_analyzer.py::test_ts04_spearman_korelasyon PASSED                 [ 66%]
-test_eduai_analyzer.py::test_ts05_csv_json_tutarlilik_ve_gizlilik PASSED     [ 83%]
+test_eduai_analyzer.py::test_ts01_olmayan_dosya_hatasi PASSED            [ 16%]
+test_eduai_analyzer.py::test_ts02_sira_kodlama PASSED                    [ 33%]
+test_eduai_analyzer.py::test_ts03_grup_birlestirme PASSED                [ 50%]
+test_eduai_analyzer.py::test_ts04_spearman_korelasyon PASSED             [ 66%]
+test_eduai_analyzer.py::test_ts05_csv_json_tutarlilik_ve_gizlilik PASSED [ 83%]
 test_eduai_analyzer.py::test_ts06_eksik_veri_temizleme_ve_ozet_uretimi PASSED [100%]
 
-============================== 6 passed in 9.33s ==============================
-```
+============================== 6 passed in 1.53s ===============================
 
 ## Katkı Bilgisi
 
