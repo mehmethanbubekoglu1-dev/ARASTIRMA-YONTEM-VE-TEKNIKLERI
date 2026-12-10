@@ -1,0 +1,37 @@
+[
+  {
+    "metrik":"Gözlem sayısı",
+    "deger":357.0,
+    "birim":"kişi"
+  },
+  {
+    "metrik":"Toplam haftalık çalışma (alt sınır tahmini)",
+    "deger":1487.0,
+    "birim":"saat\/hafta"
+  },
+  {
+    "metrik":"Ortalama haftalık çalışma (alt sınır tahmini)",
+    "deger":4.17,
+    "birim":"saat\/hafta"
+  },
+  {
+    "metrik":"5 saatten fazla çalışanların oranı",
+    "deger":51.3,
+    "birim":"%"
+  },
+  {
+    "metrik":"Yapay zekâyı çoğunlukla\/her zaman kullananların oranı",
+    "deger":61.1,
+    "birim":"%"
+  },
+  {
+    "metrik":"Spearman rho",
+    "deger":0.038,
+    "birim":"birimsiz"
+  },
+  {
+    "metrik":"Spearman p-değeri",
+    "deger":0.473,
+    "birim":"birimsiz"
+  }
+]
