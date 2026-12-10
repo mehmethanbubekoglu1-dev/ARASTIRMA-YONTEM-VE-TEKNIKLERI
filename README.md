@@ -59,7 +59,7 @@ pytest -v test_eduai_analyzer.py
 * Sıralı veriler için uygulanan Spearman korelasyonu sonucunda iki değişken arasında istatistiksel olarak anlamlı bir ilişki görülmemiştir ($\rho = 0,038$, $p = 0,473$).
 
 **PyTest Çıktısı:**
-
+```txt
 ============================= test session starts ==============================
 platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
 cachedir: .pytest_cache
@@ -75,7 +75,7 @@ test_eduai_analyzer.py::test_ts05_csv_json_tutarlilik_ve_gizlilik PASSED [ 83%]
 test_eduai_analyzer.py::test_ts06_eksik_veri_temizleme_ve_ozet_uretimi PASSED [100%]
 
 ============================== 6 passed in 1.53s ===============================
-
+```
 ## Katkı Bilgisi
 
 * **Mehmethan Bubekoğlu (361526034):** Veri setinin hazırlanması, istatistiksel analizler, grafik çizimleri, UML diyagramları, PyTest test senaryoları, akademik makale ve GitHub/Colab dokümantasyonu.
