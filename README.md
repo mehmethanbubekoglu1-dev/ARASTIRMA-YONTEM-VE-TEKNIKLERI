@@ -27,7 +27,7 @@ Sistemi tasarlarken okuma, temizleme, analiz ve raporlama adımlarını birbirin
 
 | Dosya Adı | İçeriği |
 | :--- | :--- |
-| `Hafta6_AI_ve_Ders_Calisma_Analizi (6).ipynb` | Veri hazırlama, istatistiksel hesaplamalar ve grafiklerin yer aldığı Colab defteri |
+| `AI_ve_Ders_Calisma_Analizi_Final.ipynb` | Veri hazırlama, istatistiksel hesaplamalar ve grafiklerin yer aldığı Colab defteri |
 | `test_eduai_analyzer.py` | 7 UML sınıfının Python uygulaması ve 6 senaryolu PyTest test kodları |
 | `UseCase.png`, `CLASS.png`, `Activity1.png` | Sistemin güncel UML diyagramları |
 | `ai_calisma_sonuclar.zip` | Analiz sonucunda üretilen CSV, JSON ve grafik dosyaları |
