@@ -43,7 +43,7 @@ pip install pandas scipy matplotlib pytest
 
 **Analizi Çalıştırmak İçin:**
 1. Mendeley Data sayfasından `survey_cleaned_english.csv` dosyasını indirip çalışma klasörüne ekleyin.
-2. `Hafta6_AI_ve_Ders_Calisma_Analizi (6).ipynb` dosyasını Google Colab veya Jupyter Notebook üzerinde açıp tüm hücreleri sırayla çalıştırın.
+2. `AI_ve_Ders_Calisma_Analizi_Final.ipynb` dosyasını Google Colab veya Jupyter Notebook üzerinde açıp tüm hücreleri sırayla çalıştırın.
 
 **Yazılım Testlerini Çalıştırmak İçin:**
 Terminalde depo dizinine geçerek aşağıdaki komutu çalıştırabilirsiniz:
